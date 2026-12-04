@@ -35,3 +35,7 @@ spec:
     publishArtifactSuffix: .
     publishBaseDirectory: dist
     customRunner: "group: Larger Runners - OpenShift Static-IP"
+    mavenArtifactModule: ""
+    mavenLibraryModules: ""
+    mavenPublishManualSnapshots: false
+    mavenPublishPrSnapshots: false
