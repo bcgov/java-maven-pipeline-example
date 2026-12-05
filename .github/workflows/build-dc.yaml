@@ -147,8 +147,8 @@ jobs:
           | **Package** | [deployment-config](${{ env.PACKAGE_URL }}) |
           | **Deploy Type** | \`${{ env.DEPLOY_TYPE }}\` |
           | **Deployment Config Path** | \`${{ env.DEPLOY_CONFIG_PATH }}\` |
-          | **Artifact SHA256** | \`${{ env.ARTIFACT_SHA256 }}\` |
-          | **Artifact Size** | \`${{ env.ARTIFACT_SIZE }}\`
+          | **Artifact SHA256** | \`${ARTIFACT_SHA256}\` |
+          | **Artifact Size** | \`${ARTIFACT_SIZE}\`
           EOF
         env:
           PROJECT_TAG: ${{ steps.set-version.outputs.tag }}
