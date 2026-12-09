@@ -9,7 +9,7 @@ on:
         type: boolean
       url:
         description: "The Broker URL"
-        default: https://broker.example.invalid
+        default: https://broker.io.nrs.gov.bc.ca
         type: string
     secrets:
       token:
