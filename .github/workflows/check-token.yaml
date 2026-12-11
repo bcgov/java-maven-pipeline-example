@@ -52,6 +52,7 @@ jobs:
         shell: bash
         run: |
           if [[ -z "$BROKER_JWT" ]]; then
+            echo "::warning::Broker secret broker_jwt_e985d455_b0ff_470b_8731_e004fcfac915 is missing, empty, or unavailable to this workflow run. Token validation cannot proceed. If this is the wrong secret, change the Client ID (clientId in catalog-composer.yaml) and regenerate."
             echo "Error: Broker token is empty."
             exit 1
           fi
